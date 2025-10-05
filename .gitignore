@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Numpy datasets or trained models (optional)
+dataset/
+*.npy
+text_to_pose_model.pth
+dataset_images/
+# OS files
+.DS_Store
+Thumbs.db
